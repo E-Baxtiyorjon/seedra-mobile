@@ -1,0 +1,361 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Lexend", sans-serif;
+}
+
+body{
+    background-color: #eee9e9;
+
+}
+
+.con{
+    width: 375px;
+
+}
+
+.sayt{
+    background-color: #fff;
+    width: 375px;
+}
+
+.navbar{
+    display: flex;  
+    align-items: center;
+    height: 74px;   
+    background-color: #fff;
+    box-shadow: 0px 0px 3px 0px;
+}
+
+.cost{
+    display: flex;
+    align-items: center;
+    /* background-color: #fff; */
+    margin-top: 20px;
+}
+
+.main-title h1{
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.main-title p{
+    font-weight: 300;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.cost h3{
+    font-size: 22px;
+    color: #70737C;
+    text-decoration: line-through;
+}
+
+.main{
+    width: 345px;
+    height: 663px;
+    background-color: #fff;
+
+    background-color: #EAF1EB;
+    background-image: url(close-up-fresh-green-basil-herb-leaves-isolated-white-background\ 1\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-position-y: top;
+    border-radius: 24px;
+    margin-top: 30px;
+}
+
+.main-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-btns{
+    margin-top: 20px;
+}
+
+.btn1{
+    width: 142px;
+    height: 47px;
+    border-radius: 8px;
+    background-color: #359740;
+    color: #fff;
+    border: none;
+
+}
+
+
+.btn2{
+    width: 123px;
+    height: 47px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    color: #359740;
+}
+
+.we-sell{
+    text-align: center;
+    background-image: url(Frame\ \(15\).png);
+    background-repeat: no-repeat;
+    width: 345px;
+    height: 178px;
+    background-position: right;
+    background-position-y: bottom;
+    background-color: #FFE62E17;
+}
+.we-sell h1{
+    margin-top: 32px;
+    margin-bottom: 10px;
+}
+
+.prod-title{
+    display: flex;
+    margin-top: 40px;
+}
+
+.prod-title h1{
+    font-size: 22px;
+    color: #1F2533;
+}
+
+.prod-title button{
+    width: 124px;
+    height: 47px;
+    border: 1px solid #EFEFEF;
+}
+
+.prd-btns button{
+     width: 124px;
+    height: 47px;
+    border: 1px solid #EFEFEF;
+    margin-top: 27px;
+}
+
+.prd-btns{
+    text-align: center;
+}
+
+.btn1{
+    width: 110px;
+    height: 57px;
+}
+
+.rating{
+    display: flex;
+    width: 150px;
+    margin: 0;
+    color: #70737C;
+    margin-top: 30px;
+}
+
+
+.cart h1{
+    font-size: 16px;
+    color: #1F2533;
+    margin-top: 10px;
+}
+
+
+.buy{
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+    color: #1F2533;
+    justify-content: space-between;
+    margin: 0;
+
+}
+
+.blog-title{
+    display: flex;
+    margin-top: 60px;
+}
+
+.parragraf{
+    color: #1F2533;
+    display: flex;
+    align-items: center;
+    width: 120px;
+    margin: 0;  
+    margin-left: 20px;
+}   
+
+.spinach{
+    background-color: #EAF1EB;
+    height: 400px;
+    width: 317px;
+    border-radius: 12px;
+    background-image: url(image\ 2\ \(3\).png);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-position-y: bottom;
+    margin-top: 32px;
+}
+
+.spinach button{
+    width: 106px;
+    height: 51px;
+    background-color: #fff;
+    border: 1px solid #EFEFEF;    
+    color: #359740;
+    border-radius: 8px;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.spinach h1{
+    font-size: 18px;
+    width: 273px;
+    margin-top: 15px;
+}
+.spinach p{
+    /* font-size: 18px; */
+    /* width: 273px; */
+    margin-left: 20px;
+    margin-top: 8px;
+
+}
+
+.c-profile{
+    display: flex;
+    margin-top: 22px;
+}
+
+
+.pr-title h1{
+    font-size: 18px;
+}
+.pr-title p{
+    color: #70737C;
+
+}
+
+
+.client-title h1{
+    font-size: 22px;
+    margin-top: 51px;
+    margin-bottom: 27px;
+}
+
+.client-title p{
+    color: #70737C;
+}
+
+.carla-card{
+    width: 318px;
+    height: 344px;
+    border: 1px solid #EFEFEF;
+    border-radius: 12px;
+}
+
+
+.about img{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.about p{
+    line-height: 28px;
+    color: #1F2533;
+    width: 283px;
+    height: 196px;  
+}
+
+
+
+.help h1{
+    width: 237px;
+    font-size: 22px;
+}
+
+
+
+.help p{
+    margin-top: 19px;
+    width: 345px;
+    font-weight: 300;
+    font-size: 16px;
+    color: #1F2533;
+}
+
+.wew{
+    transform: translateY(-360px);
+    z-index: -4;
+    /* margin-right: 100px; */
+}
+
+.help img{
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.qwer{
+    display: flex;
+    color:#70737C;
+    
+}
+.qwa{
+    height: 322px;
+}
+
+.mns img{
+    text-align: center;
+    display: flex;
+    align-items: center;
+
+}
+
+.mns{
+    background-color: #fff;
+    font-weight: 400;
+
+}
+
+.mn2 h4{
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.mns img{
+    margin-top: 115px;
+    /* margin-bottom: 35px; */
+}
+
+.mns h4{
+    margin-top: 26px;
+}
+
+
+
+
+.help{
+    background-color: #dcdcdc40;
+    margin-top: 40px;
+}
+
+.foot h3 {
+    font-size: 14px;
+    color: #70737C;
+
+}
+
+.foot{
+    display: flex;
+    gap: 150px;
+    margin-top: 30px;
+}
+
+hr{
+    margin-top: 26px;
+}
